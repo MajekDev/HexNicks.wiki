@@ -14,7 +14,11 @@ This permission node allows players to use standard color codes (ex. \<red\>, \<
 
 ## How to negate permissions with LuckPerms
 
-If you wanted to, for example, only give certain groups permission to use gradients, you would need to negate the permission for the other groups. To do this using LuckPerms, you would run `/lp group <group> permission set hexnicks.nick.gradient false`, replacing `<group>` with the name of the group you're modifying.
+If you wanted to, for example, only give certain groups permission to use gradients, you would need to negate the permission for the other groups. To do this using LuckPerms, you would run 
+```
+/lp group <group> permission set hexnicks.nick.gradient false
+```
+replacing `<group>` with the name of the group you're modifying.
 
 <!--
 - `hexnicks.nick` - Permission to change your own nickname.
