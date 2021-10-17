@@ -6,4 +6,4 @@ HexNicks lives here on GitHub. If you have a bug report, or even a feature reque
 
 ## Pages
 - [Commands](https://github.com/Majekdor/HexNicks/wiki/Commands)
-- Permissions
+- [Permissions](https://github.com/Majekdor/HexNicks/wiki/Permissions)
