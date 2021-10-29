@@ -5,5 +5,6 @@ This documentation is a constant work in progress so if you feel something is mi
 HexNicks lives here on GitHub. If you have a bug report, or even a feature request, feel free to open an [issue](https://github.com/Majekdor/HexNicks/issues). The issues tab does not have to be just issues with the plugin, you are welcome to open an issue for an idea you have for improvement. There is also the [discussions](https://github.com/Majekdor/HexNicks/discussions) tab where you're welcome to post, please just follow the guidelines from this [post](https://github.com/Majekdor/HexNicks/discussions/28).
 
 ## Pages
+- [Color Formatting](https://github.com/Majekdor/HexNicks/wiki/Color%20Formatting)
 - [Commands](https://github.com/Majekdor/HexNicks/wiki/Commands)
 - [Permissions](https://github.com/Majekdor/HexNicks/wiki/Permissions)
