@@ -10,7 +10,7 @@ This permission node allows players to use the command [/nick](https://github.co
 
 This permission node allows players to use standard color codes (ex. \<red\>, \<dark_blue\>) in their nicknames.
 
-> Read about color formatting here.
+> Read about color formatting [here](https://github.com/MajekDev/HexNicks/wiki/Color-Formatting).
 
 ## hexnicks.nick.hex
 
