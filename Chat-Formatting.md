@@ -13,3 +13,5 @@ There are two placeholders you must include, `{displayname}`, which will be repl
 There are also two additional placeholders, `{prefix}` and `{suffix}`, which will be replaced by the player's [Vault](https://github.com/milkbowl/Vault) prefix and/or suffix assuming Vault is hooked and running on the server.
 
 You may also include placeholders from [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) and they will be parsed.
+
+HexNicks' PlaceholderAPI placeholder for use in other plugins is `%hexnicks_nick%`.
