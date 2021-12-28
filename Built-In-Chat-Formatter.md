@@ -5,3 +5,11 @@ The built-in chat formatter allows HexNicks to control how your chat is formatte
 By default, the chat format is the same as vanilla Minecraft, with angle brackets around the display name (nickname). This can be changed to whatever format you like, but please remember to maintain correct YAML syntax. Use a syntax checker [here](https://yamlchecker.com/).
 
 > Note: A typical problem is forgetting to wrap the format in quotations (""). If it's not working make sure you try this before asking for support.
+
+### Placeholders
+
+There are two placeholders you must include, `{displayname}`, which will be replaced by the player's display name (nickname), and `message`, which will be replaced by the chat message.
+
+There are also two additional placeholders, `{prefix}` and `{suffix}`, which will be replaced by the player's [Vault](https://github.com/milkbowl/Vault) prefix and/or suffix assuming Vault is hooked and running on the server.
+
+You may also include placeholders from [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) and they will be parsed.
