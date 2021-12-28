@@ -52,6 +52,10 @@ This permission node is a dangerous one to grant as it allows players to inject 
 
 > Read about chat formatting [here](https://github.com/MajekDev/HexNicks/wiki/Chat-Formatting).
 
+## Blocking Certain Color Usage
+
+You can block players, or ranks if you use a permissions manager, from using certain colors via permissions. Simply give them the permission `hexnicks.color.<name>.block` replacing name with the name of the color code you wish to block them from using. Use the standard Minecraft color names, they can be found [here](https://minecraft.fandom.com/wiki/Formatting_codes).
+
 ## How to negate permissions with LuckPerms
 
 If you wanted to, for example, only give certain groups permission to use gradients, you would need to negate the permission for the other groups. To do this using LuckPerms, you would run 
