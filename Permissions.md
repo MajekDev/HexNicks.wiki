@@ -50,7 +50,7 @@ This permission node is intended for staff and allows them to use [/nicksreload]
 
 This permission node is a dangerous one to grant as it allows players to inject things like hover events and click-to-run-command events into chat. Players without this permission will only be able to use MiniMessage tags for colors in chat. This permission allows them to use all MiniMessage tags in chat.
 
-> Read about chat formatting here.
+> Read about chat formatting [here](https://github.com/MajekDev/HexNicks/wiki/Chat-Formatting).
 
 ## How to negate permissions with LuckPerms
 
