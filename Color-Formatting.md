@@ -6,7 +6,7 @@ MiniMessage uses tags for colors and formatting. Tags have a start tag and an en
 ## Legacy Colors
 These are the color codes that a lot of people are still used to. Codes like `&a`, `&l`, `&x&r&r&g&g&b&b`. These are called legacy codes because the Minecraft chat, and other things, does not use raw strings anymore. By default, HexNicks will not parse these codes. If you want to use them in your nicknames you need to enable `legacy-support` in the config.
 
-> See config documentation here.
+> See config documentation [here](https://github.com/MajekDev/HexNicks/wiki/Configuration-Options).
 
 If enabled these codes will be parsed and probably work fine, though you will not receive support for issues relating to legacy codes.
 
