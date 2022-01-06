@@ -8,7 +8,7 @@ By default, the chat format is the same as vanilla Minecraft, with angle bracket
 
 ### Placeholders
 
-There are two placeholders you must include, `{displayname}`, which will be replaced by the player's display name (nickname), and `message`, which will be replaced by the chat message.
+There are two placeholders you must include, `{displayname}`, which will be replaced by the player's display name (nickname), and `{message}`, which will be replaced by the chat message.
 
 There are also two additional placeholders, `{prefix}` and `{suffix}`, which will be replaced by the player's [Vault](https://github.com/milkbowl/Vault) prefix and/or suffix assuming Vault is hooked and running on the server.
 
