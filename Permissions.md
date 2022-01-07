@@ -54,7 +54,7 @@ This permission node is a dangerous one to grant as it allows players to inject 
 
 ## Blocking Certain Color Usage
 
-You can block players, or ranks if you use a permissions manager, from using certain colors via permissions. Simply give them the permission `hexnicks.color.<name>.block` replacing `<name>` with the name of the color code you wish to block them from using. Use the standard Minecraft color names, they can be found [here](https://minecraft.fandom.com/wiki/Formatting_codes).
+By default, all players have permission to use all colors. You can view all of the permissions [here](https://github.com/MajekDev/HexNicks/blob/main/src/main/resources/plugin.yml#L60). To prevent a player from using a certain color code simply negate the permission for the color you want to block.
 
 ## How to negate permissions with LuckPerms
 
